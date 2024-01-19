@@ -16,6 +16,7 @@ If you like bright and fresh colors, you will love this Free Tailwind CSS Templa
 ### Installations
 * Clone the repository on your computer with the command git clone git@github.com:BudgetControl/Pwa.git.
 * Enter the repository directory with the command cd Pwa.
+* checkout on the last stable version branch for dev environment
 * Copy file .env.example on .env 
 * You have three ways for execute pea application on local machine
 * 1 Install node JS on you machine and run `nom run install:clean`
