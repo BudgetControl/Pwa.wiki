@@ -21,9 +21,9 @@ If you like bright and fresh colors, you will love this Free Tailwind CSS Templa
 * You have three ways for execute pea application on local machine
 * 1 Install node JS on you machine and run `nom run install:clean`
 * 2 Creation of the dockerfile container with Node JS
-   docker-compose -f docker-compose.yml -f docker-compose.node.yml up -d
+   docker-compose up -d
 * 3 Creation of the dockerfile container with Apache (PROD environment )
-   docker-compose -f docker-compose.yml up -d
+   docker-compose -f docker-compose.yml -f docker-compose.apache.yml up -d
   * you must edit the /etc/host file with dev.budgetcontrol.cloud 127.0.0.1
 * Wait composer install into docker container are finished
 * Enjoy
